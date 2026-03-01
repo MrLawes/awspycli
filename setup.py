@@ -18,7 +18,7 @@ setup(
     include_package_data=True,
     zip_safe=True,
     install_requires=[
-        'awscli==1.14.63',
+        'awscli==1.44.38',
     ],
     version=VERSION,
 )
